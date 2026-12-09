@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: terrio
-  version: "0.12.0"
+  version: "0.13.0"
   python_min: "3.12"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 4cd4a4afe2fcb1ef63b4825e30cb752ecd5bcb4b6b9e557e43fdc3d5e7c8c9bd
+  sha256: d8492c4075604274da256b3999377be03f0cb11ba6fa79af44354f3e5e41a7e8
 
 build:
   number: 0
